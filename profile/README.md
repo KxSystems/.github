@@ -60,6 +60,16 @@ Connectivity with external formats and messaging platforms.
 
 ---
 
+## 🏗️ Blueprints & Reference Architectures
+
+Reference Architectures highlight frequent system patterns for combining KDB-X components to support real-time, historical, and AI solutions at scale
+Blueprints take this infrastructure and apply a specific use case with ready-to-use code, data, and deployment guidance
+
+* **[kdbx-tick-reference-architecture](https://github.com/KxSystems/kdbx-tick-reference-architecture)** - Basic and scalable tickerplant system architectures under KDB-X
+* **[scalable-market-data-ingestion](https://github.com/KxSystems/blueprints-scalable-ingestion)** - A KDB-X tickerplant system implementation demonstrating scalable market data ingestion patterns
+
+---
+
 ## 🧰 ML & NLP
 
 Machine Learning and Natural Language Processing related repositories.
