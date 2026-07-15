@@ -91,7 +91,7 @@ Learning resources, example projects, and official documentation.
 * **[cookbook](https://github.com/KxSystems/cookbook)** - Companion files to the kdb+ Knowledge Base
 * **[tutorials](https://github.com/KxSystems/tutorials)** - Step‑by‑step tutorials and walkthroughs
 * **[mlnotebooks](https://github.com/KxSystems/mlnotebooks)** - Demonstration notebooks for Machine Learning
-* **[accelerators-samples](https://github.com/KxSystems/accelerators-samples)** - Demonstration of Accelerator APIs accessed via REST
+* **[accelerators-samples](https://github.com/KxSystems/accelerators-samples)** - Demonstration of Accelerator APIs accessed via REST 
 
 ---
 
@@ -104,3 +104,4 @@ Developer tools, performance benchmarks, and productivity extensions.
 * **[tsbs](https://github.com/KxSystems/tsbs)** - Time Series Benchmark Suite
 * **[nano](https://github.com/KxSystems/nano)** - Raw I/O benchmarking utilities
 * **[compression-test-taq](https://github.com/KxSystems/compression-test-taq)** - Compression performance testing for TAQ data
+* **[nyse-taq-benchmarks](https://github.com/KxSystems/NYSETAQBenchmarks)** - NYSE TAQ Benchmarks
