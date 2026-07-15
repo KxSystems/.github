@@ -101,7 +101,7 @@ Developer tools, performance benchmarks, and productivity extensions.
 
 * **[kx-vscode](https://github.com/KxSystems/kx-vscode)** - Visual Studio Code extension for kdb+/q
 * **[kx-vscode-auth](https://github.com/KxSystems/kx-vscode-auth)** - Authentication support for the VS Code extension
-* **[tsbs](https://github.com/KxSystems/tsbs)** - Time Series Benchmark Suite
-* **[nano](https://github.com/KxSystems/nano)** - Raw I/O benchmarking utilities
-* **[compression-test-taq](https://github.com/KxSystems/compression-test-taq)** - Compression performance testing for TAQ data
 * **[nyse-taq-benchmarks](https://github.com/KxSystems/NYSETAQBenchmarks)** - NYSE TAQ Benchmarks
+* **[nano](https://github.com/KxSystems/nano)** - Raw I/O benchmarking utilities
+* **[tsbs](https://github.com/KxSystems/tsbs)** - Time Series Benchmark Suite
+* **[compression-test-taq](https://github.com/KxSystems/compression-test-taq)** - Compression performance testing for TAQ data
