@@ -41,6 +41,8 @@ Language bindings for interacting with kdb+.
 * **[dbmaint](https://github.com/KxSystems/dbmaint)** - Functions for making changes to a persisted kdb+ database.
 * **[ax](https://github.com/KxSystems/ax)** - Components from the ax-libraries .
 * **[unit-test](https://github.com/KxSystems/unit-test)** - Unit testing module for KDB-X.
+* **[aws-sdk](https://github.com/KxSystems/awssdk)** - A module which wraps the AWS C++ SDK for KDB-X
+* **[skia](https://github.com/KxSystems/qskia)** - A graphics interface module via the Skia library for KDB-X.
 
 ---
 
