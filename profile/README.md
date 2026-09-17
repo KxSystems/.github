@@ -70,6 +70,7 @@ Blueprints take this infrastructure and apply a specific use case with ready-to-
 * **[kdbx-tick-reference-architecture](https://github.com/KxSystems/kdbx-tick-reference-architecture)** - Basic and scalable tickerplant system architectures under KDB-X
 * **[kx-sdk-reference-architectures](https://github.com/KxSystems/kx-sdk-reference-architectures)** - Docker and helm based reference architecture and deployment instructions to deploy Insights SDK architectures for ingesting & persisting data
 * **[scalable-market-data-ingestion](https://github.com/KxSystems/blueprints-scalable-ingestion)** - A KDB-X tickerplant system implementation demonstrating scalable market data ingestion patterns
+* **[gpu-accelerated-tca](https://github.com/KxSystems/blueprints-gpu-accelerated-tca)** - A KDB-X reference implementation that runs Transaction Cost Analysis (TCA) on GPU, comparing analytic execution times head-to-head against an identical CPU implementation
 
 ---
 
