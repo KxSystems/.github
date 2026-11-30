@@ -26,6 +26,7 @@ Language bindings for interacting with kdb+.
 * **[rkdb](https://github.com/KxSystems/ffi/)** - R client library for kdb+
 * **[jupyterq](https://github.com/KxSystems/jupyterq)** - Jupyter kernel for kdb+
 * **[kxkdb](https://github.com/KxSystems/kxkdb)** - kdb+ interface for Rust
+* **[jskdb](https://github.com/KxSystems/jskdb)** - JavaScript IPC deserialization/serialization
 
 ---
 
