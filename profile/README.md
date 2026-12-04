@@ -9,7 +9,7 @@ Welcome to the KxSystems GitHub, the home of official open-source repositories f
 Foundational projects for kdb+/q.
 
 * **[kdb](https://github.com/KxSystems/kdb)** - Companion files for kdb+ and q
-* **[kdb-taq](https://github.com/KxSystems/kdb-taq)** - Tools and schemas for TAQ-style data in kdb+
+* **[kdb-taq](https://github.com/KxSystems/kdb-taq)** - Tools and schemas for TAQ-style data in kdb+. Also see [KDB-X Taq](https://github.com/KxSystems/taq) module.
 * **[kdb-tick](https://github.com/KxSystems/kdb-tick)** - Tickerplant, RDB and pub/sub scripts
 ---
 
@@ -36,6 +36,7 @@ Language bindings for interacting with kdb+.
 
 * **[logging](https://github.com/KxSystems/logging)** - Logging utilities for KDB-X
 * **[printf](https://github.com/KxSystems/printf)** - Formatted printing mirroring `printf` C99 standard
+* **[csv](https://github.com/KxSystems/csv)** - csv loader with type inference
 * **[fusionx](https://github.com/KxSystems/fusionx)** - Portable native library wrappers for KDB-X
 * **[datagen](https://github.com/KxSystems/datagen)** - Functions for generating synthetic data for various domains
 * **[taq](https://github.com/KxSystems/taq)** - Parse NYSE TAQ psv files and persist results in kdb+ format.
@@ -44,6 +45,7 @@ Language bindings for interacting with kdb+.
 * **[unit-test](https://github.com/KxSystems/unit-test)** - Unit testing module for KDB-X.
 * **[aws-sdk](https://github.com/KxSystems/awssdk)** - A module which wraps the AWS C++ SDK for KDB-X
 * **[skia](https://github.com/KxSystems/qskia)** - A graphics interface module via the Skia library for KDB-X.
+* **[tbl](https://github.com/KxSystems/tbl)** - Table utility functions
 
 ---
 
@@ -70,7 +72,6 @@ Blueprints take this infrastructure and apply a specific use case with ready-to-
 
 * **[kdbx-tick-reference-architecture](https://github.com/KxSystems/kdbx-tick-reference-architecture)** - Basic and scalable tickerplant system architectures under KDB-X
 * **[kx-sdk-reference-architectures](https://github.com/KxSystems/kx-sdk-reference-architectures)** - Docker and helm based reference architecture and deployment instructions to deploy Insights SDK architectures for ingesting & persisting data
-* **[scalable-market-data-ingestion](https://github.com/KxSystems/blueprints-scalable-ingestion)** - A KDB-X tickerplant system implementation demonstrating scalable market data ingestion patterns
 * **[gpu-accelerated-tca](https://github.com/KxSystems/blueprints-gpu-accelerated-tca)** - A KDB-X reference implementation that runs Transaction Cost Analysis (TCA) on GPU, comparing analytic execution times head-to-head against an identical CPU implementation
 
 ---
