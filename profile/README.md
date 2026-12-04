@@ -34,6 +34,7 @@ Language bindings for interacting with kdb+.
 
 > **KDB‑X** introduced a module framework to `q`. Projects in this section are **incompatible with earlier versions of kdb+**.
 
+* **[module-template](https://github.com/KxSystems/module-template)** - A template repository for creating a new KDB-X module
 * **[logging](https://github.com/KxSystems/logging)** - Logging utilities for KDB-X
 * **[printf](https://github.com/KxSystems/printf)** - Formatted printing mirroring `printf` C99 standard
 * **[csv](https://github.com/KxSystems/csv)** - csv loader with type inference
